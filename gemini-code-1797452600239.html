@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Convite de Formatura | Drª Kívia Alencar — Odontologia 2026.2</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Great+Vibes&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --off-white: #f8f5ef;
+      --off-white-warm: #f1ece1;
+      --gold-light: #e5c675;
+      --gold-mid: #c59b38;
+      --gold-dark: #946d1d;
+      --text-ink: #3d3222;
+    }
+
+    body {
+      font-family: 'Cormorant Garamond', serif;
+      background-color: var(--off-white);
+      color: var(--text-ink);
+      overflow-x: hidden;
+    }
+
+    .font-script {
+      font-family: 'Great Vibes', cursive;
+    }
+
+    .font-sans-clean {
+      font-family: 'Montserrat', sans-serif;
+    }
+
+    /* Textura Off-White com relevo botânico sutil */
+    .embossed-paper {
+      background-color: #f8f5ef;
+      background-image:
+        radial-gradient(circle at 20% 25%, rgba(255, 255, 255, 0.9) 0%, rgba(235, 227, 212, 0.45) 45%, transparent 70%),
+        radial-gradient(circle at 80% 75%, rgba(255, 255, 255, 0.85) 0%, rgba(230, 221, 204, 0.5) 50%, transparent 75%),
+        repeating-linear-gradient(45deg, rgba(197, 155, 56, 0.03) 0px, rgba(197, 155, 56, 0.03) 2px, transparent 2px, transparent 10px);
+    }
+
+    /* Texto dourado metálico */
+    .gold-foil-text {
+      background: linear-gradient(135deg, #946d1d 0%, #d4af37 35%, #f3dc8b 50%, #b88a28 70%, #8a6315 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      text-shadow: 0px 1px 2px rgba(148, 109, 29, 0.15);
+    }
+
+    /* Envelope e Animação de Abertura */
+    #envelope-cover {
+      transition: opacity 0.9s cubic-bezier(0.4, 0, 0.2, 1), transform 0.9s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    #envelope-cover.opened {
+      opacity: 0;
+      transform: scale(1.05);
+      pointer-events: none;
+    }
+
+    .envelope-flap {
+      clip-path: polygon(0 0, 100% 0, 100% 44%, 50% 58%, 0 44%);
+      background: linear-gradient(180deg, #fcfaf5 0%, #efe9dc 100%);
+      box-shadow: 0 12px 30px rgba(120, 95, 45, 0.14);
+    }
+
+    /* Lacre de Cera Dourado */
+    .wax-seal-btn {
+      transition: transform 0.35s ease, filter 0.35s ease;
+      filter: drop-shadow(0 12px 20px rgba(115, 82, 18, 0.35));
+    }
+
+    .wax-seal-btn:hover {
+      transform: scale(1.06);
+      filter: drop-shadow(0 16px 26px rgba(115, 82, 18, 0.45));
+    }
+
+    .wax-seal-btn:active {
+      transform: scale(0.97);
+    }
+
+    @keyframes pulseGentle {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.03); }
+    }
+
+    .seal-pulse {
+      animation: pulseGentle 3s infinite ease-in-out;
+    }
+
+    /* Moldura em Arco para a Foto */
+    .arch-frame {
+      border-radius: 9999px 9999px 24px 24px;
+      border: 2px solid #c59b38;
+      box-shadow: 0 20px 45px rgba(125, 96, 36, 0.16), inset 0 0 0 6px #f8f5ef;
+    }
+  </style>
+</head>
+<body class="embossed-paper antialiased selection:bg-[#d4af37]/20">
+
+  <!-- CAPA INTERATIVA DO ENVELOPE COM LACRE DOURADO -->
+  <div id="envelope-cover" class="fixed inset-0 z-50 flex flex-col items-center justify-between px-6 py-12 embossed-paper overflow-hidden">
+    <!-- Fundo floral em relevo SVG -->
+    <svg class="absolute inset-0 w-full h-full opacity-45 pointer-events-none" viewBox="0 0 800 1200" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice">
+      <defs>
+        <filter id="emboss" x="-10%" y="-10%" width="120%" height="120%">
+          <feDropShadow dx="1.5" dy="2" stdDeviation="2" flood-color="#d5cbb8" flood-opacity="0.85"/>
+          <feDropShadow dx="-1.5" dy="-1.5" stdDeviation="1.5" flood-color="#ffffff" flood-opacity="0.95"/>
+        </filter>
+      </defs>
+      <g filter="url(#emboss)" stroke="#ebe3d5" stroke-width="3" fill="#f7f3eb">
+        <path d="M120 180 C60 110, 140 20, 210 70 C270 110, 220 210, 120 180 Z"/>
+        <path d="M145 165 C155 120, 175 95, 190 80" stroke="#e2d8c7" stroke-width="2"/>
+        <path d="M640 260 C580 180, 670 80, 740 140 C800 190, 740 290, 640 260 Z"/>
+        <path d="M160 880 C90 800, 190 690, 260 760 C320 820, 260 920, 160 880 Z"/>
+        <path d="M610 980 C540 900, 640 790, 710 860 C770 920, 710 1020, 610 980 Z"/>
+        <path d="M350 1120 C290 1050, 380 960, 440 1020 C490 1070, 440 1150, 350 1120 Z"/>
+      </g>
+    </svg>
+
+    <!-- Aba superior do envelope -->
+    <div class="envelope-flap absolute inset-x-0 top-0 h-[58%] border-b border-[#d4af37]/30 pointer-events-none"></div>
+
+    <!-- Cabeçalho da Capa -->
+    <div class="relative z-10 text-center mt-4 space-y-2">
+      <p class="font-sans-clean text-[11px] uppercase tracking-[0.35em] text-[#8c6b27]">
+        Formatura em Odontologia • 2026.2
+      </p>
+      <p class="italic text-lg sm:text-xl text-[#5c4a2e]">
+        Com alegria, convidamos você para celebrar esta conquista
+      </p>
+      <div class="pt-2">
+        <span class="block text-sm uppercase tracking-[0.25em] text-[#946d1d] font-semibold">Drª</span>
+        <h1 class="font-script text-5xl sm:text-7xl gold-foil-text py-1">
+          Kívia Alencar
+        </h1>
+      </div>
+    </div>
+
+    <!-- Lacre de Cera Dourado Interativo (Lavanda/Trigo com Laço) -->
+    <div class="relative z-20 flex flex-col items-center my-auto">
+      <button
+        id="open-seal-btn"
+        aria-label="Toque no lacre dourado para abrir o convite"
+        class="wax-seal-btn seal-pulse cursor-pointer focus:outline-none group"
+      >
+        <svg class="w-36 h-36 sm:w-44 sm:h-44" viewBox="0 0 220 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <radialGradient id="goldWaxOuter" cx="35%" cy="30%" r="70%">
+              <stop offset="0%" stop-color="#f5dc8c"/>
+              <stop offset="35%" stop-color="#d4a63a"/>
+              <stop offset="75%" stop-color="#a87b1e"/>
+              <stop offset="100%" stop-color="#7c560d"/>
+            </radialGradient>
+            <radialGradient id="goldWaxInner" cx="45%" cy="40%" r="60%">
+              <stop offset="0%" stop-color="#e3ba54"/>
+              <stop offset="60%" stop-color="#be9029"/>
+              <stop offset="100%" stop-color="#946b14"/>
+            </radialGradient>
+            <filter id="waxRelief"
